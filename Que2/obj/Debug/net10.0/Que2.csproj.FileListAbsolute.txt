@@ -1,0 +1,14 @@
+/Users/coco/RiderProjects/Que2/Que2/bin/Debug/net10.0/Que2
+/Users/coco/RiderProjects/Que2/Que2/bin/Debug/net10.0/Que2.deps.json
+/Users/coco/RiderProjects/Que2/Que2/bin/Debug/net10.0/Que2.runtimeconfig.json
+/Users/coco/RiderProjects/Que2/Que2/bin/Debug/net10.0/Que2.dll
+/Users/coco/RiderProjects/Que2/Que2/bin/Debug/net10.0/Que2.pdb
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.AssemblyInfoInputs.cache
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.AssemblyInfo.cs
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.csproj.CoreCompileInputs.cache
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.dll
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/refint/Que2.dll
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.pdb
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/Que2.genruntimeconfig.cache
+/Users/coco/RiderProjects/Que2/Que2/obj/Debug/net10.0/ref/Que2.dll
